@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+  <defs><radialGradient id="g"><stop stop-color="#ffeaf3"/><stop offset=".55" stop-color="#c36f9d"/><stop offset="1" stop-color="#42173e"/></radialGradient></defs>
+  <rect width="800" height="900" fill="url(#g)"/>
+  <circle cx="400" cy="310" r="180" fill="#fff" opacity=".18"/>
+  <path d="M220 720c37-225 96-325 180-325 87 0 148 104 185 325" fill="#ffeaf2" opacity=".25"/>
+  <path d="M385 660c-115-130-250 14-130 142l130 128 130-128c120-128-15-272-130-142z" fill="#ff82b6" opacity=".45"/>
+  <text x="400" y="850" text-anchor="middle" fill="#fff" font-family="Georgia" font-size="31" letter-spacing="6">MY FAVOURITE MAGIC</text>
+</svg>

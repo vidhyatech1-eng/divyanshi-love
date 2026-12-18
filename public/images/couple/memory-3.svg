@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#ba83c3"/><stop offset="1" stop-color="#30102f"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <circle cx="400" cy="390" r="205" fill="none" stroke="#f8d4e3" stroke-width="8" opacity=".55"/>
+  <circle cx="400" cy="390" r="150" fill="#f7bed2" opacity=".28"/>
+  <path d="M170 830c70-235 145-335 230-335 88 0 164 111 232 335" fill="#210820" opacity=".54"/>
+  <text x="400" y="910" text-anchor="middle" fill="#f9dde9" font-family="Georgia" font-size="34" letter-spacing="5">HOME IS YOU</text>
+</svg>

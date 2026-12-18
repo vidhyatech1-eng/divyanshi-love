@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1c0d3"/><stop offset="1" stop-color="#7a416f"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <circle cx="310" cy="400" r="160" fill="#f9e0e9" opacity=".72"/>
+  <circle cx="510" cy="410" r="150" fill="#ffeef4" opacity=".66"/>
+  <path d="M210 870c55-255 120-350 202-350 93 0 170 117 230 350" fill="#4d1e43" opacity=".75"/>
+  <text x="400" y="895" text-anchor="middle" fill="#fff" font-family="Georgia" font-size="38" letter-spacing="8">A BEAUTIFUL BEGINNING</text>
+</svg>

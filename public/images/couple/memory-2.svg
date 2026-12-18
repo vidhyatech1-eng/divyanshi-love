@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs><radialGradient id="g"><stop stop-color="#fff2f7"/><stop offset=".55" stop-color="#d27fa9"/><stop offset="1" stop-color="#3f1644"/></radialGradient></defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <path d="M250 850c12-280 64-480 150-480 92 0 146 205 164 480" fill="#fff" opacity=".35"/>
+  <path d="M400 310c-92-120-230 12-120 134l120 120 120-120c110-122-28-254-120-134z" fill="#f47ba9" opacity=".7"/>
+  <text x="400" y="912" text-anchor="middle" fill="#fff" font-family="Georgia" font-size="34" letter-spacing="6">YOU + ME</text>
+</svg>

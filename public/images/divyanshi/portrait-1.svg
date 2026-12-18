@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8d6e3"/><stop offset="1" stop-color="#bb6da2"/></linearGradient></defs>
+  <rect width="800" height="900" fill="url(#g)"/>
+  <circle cx="400" cy="290" r="155" fill="#ffeaf2" opacity=".72"/>
+  <path d="M115 900c36-320 127-455 285-455 164 0 258 136 290 455" fill="#633052" opacity=".72"/>
+  <g fill="#fff" opacity=".55"><circle cx="124" cy="190" r="8"/><circle cx="670" cy="124" r="11"/><circle cx="690" cy="330" r="6"/></g>
+  <text x="400" y="840" text-anchor="middle" fill="#fff" font-family="Georgia" font-size="36" letter-spacing="7">DIVYANSHI</text>
+</svg>

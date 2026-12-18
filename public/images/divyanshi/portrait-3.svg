@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#9d76c2"/><stop offset=".55" stop-color="#d593b5"/><stop offset="1" stop-color="#f8e4ed"/></linearGradient></defs>
+  <rect width="800" height="900" fill="url(#g)"/>
+  <circle cx="400" cy="320" r="170" fill="#fff" opacity=".25"/>
+  <path d="M150 880c40-300 125-430 250-430 128 0 216 135 250 430" fill="#4a2151" opacity=".62"/>
+  <g fill="#fff" opacity=".65"><circle cx="120" cy="150" r="7"/><circle cx="690" cy="230" r="12"/><circle cx="615" cy="95" r="5"/></g>
+  <text x="400" y="845" text-anchor="middle" fill="#fff" font-family="Georgia" font-size="33" letter-spacing="6">YOU MAKE THE UNIVERSE BRIGHTER</text>
+</svg>
